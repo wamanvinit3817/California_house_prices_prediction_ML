@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Conda / venv
+env/
+venv/
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models & data
+model.pkl
+pipeline.pkl
+*.csv
+model/
+data/
+
+# VS Code
+.vscode/
